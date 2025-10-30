@@ -1,0 +1,26 @@
+{
+  "name": "base16-grayscale-cursor",
+  "displayName": "Base16 Grayscale",
+  "description": "Base16 Grayscale theme for Cursor",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.0.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Base16 Grayscale",
+        "uiTheme": "vs-dark",
+        "path": "./themes/base16-grayscale.json"
+      }
+    ]
+  },
+  "publisher": "base16",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
